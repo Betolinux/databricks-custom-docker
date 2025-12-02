@@ -1,0 +1,19 @@
+# Custom Python packages for Databricks cluster
+# Add any additional packages your cluster needs
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=10.0.0
+
+# Additional utilities
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Visualization (optional)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Testing
+pytest>=7.4.0
+
